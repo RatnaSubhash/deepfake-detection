@@ -1,0 +1,102 @@
+{
+ "name": "add-s1",
+ "config": {
+  "fusion": "add",
+  "size": 224,
+  "epochs": 4,
+  "batch": 128,
+  "lr": 0.0005,
+  "dropout": 0.3,
+  "seed": 1
+ },
+ "best_epoch": 4,
+ "scale": 1.139153242111206,
+ "bias": -0.47257596254348755,
+ "val_auc": 0.982,
+ "test": {
+  "images": 21316,
+  "auc": 0.9824,
+  "auc_95": [
+   0.9809,
+   0.984
+  ],
+  "accuracy": 0.9367,
+  "fakes_caught": 0.9472,
+  "reals_flagged": 0.0739,
+  "calibration_error": 0.0144,
+  "answered": 0.9501,
+  "accuracy_when_answered": 0.9568
+ },
+ "test_by_source": {
+  "DF40_CDF_FS": {
+   "images": 3322,
+   "auc": 0.9776,
+   "auc_95": [
+    0.9729,
+    0.9818
+   ],
+   "accuracy": 0.9199,
+   "fakes_caught": 0.944,
+   "reals_flagged": 0.1042,
+   "calibration_error": 0.0392,
+   "answered": 0.941,
+   "accuracy_when_answered": 0.9459
+  },
+  "DF40_FF_EFS": {
+   "images": 5992,
+   "auc": 0.9986,
+   "auc_95": [
+    0.9981,
+    0.9991
+   ],
+   "accuracy": 0.9828,
+   "fakes_caught": 0.973,
+   "reals_flagged": 0.0074,
+   "calibration_error": 0.0225,
+   "answered": 0.9831,
+   "accuracy_when_answered": 0.9891
+  },
+  "DF40_FF_FS": {
+   "images": 6002,
+   "auc": 0.9622,
+   "auc_95": [
+    0.9578,
+    0.9664
+   ],
+   "accuracy": 0.9047,
+   "fakes_caught": 0.9363,
+   "reals_flagged": 0.1278,
+   "calibration_error": 0.0375,
+   "answered": 0.9404,
+   "accuracy_when_answered": 0.9266
+  },
+  "OpenFake": {
+   "images": 6000,
+   "auc": 0.983,
+   "auc_95": [
+    0.9807,
+    0.9852
+   ],
+   "accuracy": 0.932,
+   "fakes_caught": 0.9343,
+   "reals_flagged": 0.0703,
+   "calibration_error": 0.016,
+   "answered": 0.9318,
+   "accuracy_when_answered": 0.9592
+  }
+ },
+ "stylegan_unseen": {
+  "images": 15550,
+  "auc": 0.6722,
+  "auc_95": [
+   0.6637,
+   0.6813
+  ],
+  "accuracy": 0.5951,
+  "fakes_caught": 0.5191,
+  "reals_flagged": 0.2679,
+  "calibration_error": 0.2354,
+  "answered": 0.7375,
+  "accuracy_when_answered": 0.6189
+ }
+}

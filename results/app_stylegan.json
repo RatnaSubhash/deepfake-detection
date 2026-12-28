@@ -1,0 +1,16 @@
+{
+ "sampled": 4000,
+ "no_face_found": 0,
+ "images": 4000,
+ "auc": 0.6451,
+ "auc_95": [
+  0.6293,
+  0.6624
+ ],
+ "accuracy": 0.5807,
+ "fakes_caught": 0.3285,
+ "reals_flagged": 0.167,
+ "calibration_error": 0.2565,
+ "answered": 0.7802,
+ "accuracy_when_answered": 0.5988
+}

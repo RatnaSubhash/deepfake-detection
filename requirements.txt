@@ -1,0 +1,8 @@
+fastapi>=0.115
+numpy>=1.26
+opencv-python-headless>=4.10,<5
+python-multipart>=0.0.18
+safetensors>=0.4
+torch>=2.4
+torchvision>=0.19
+uvicorn>=0.30

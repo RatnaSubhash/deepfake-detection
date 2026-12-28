@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deepfake detection</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Deepfake detection</h1>
+  <p>Checks the faces in a photo or video for signs of face swapping or AI generation. Files are analysed on this computer and not kept.</p>
+</header>
+<main>
+  <label id="drop" for="file">
+    <strong>Choose a photo or video</strong>
+    <span>or drop one here</span>
+    <input id="file" type="file" accept="image/*,video/*">
+  </label>
+  <p id="status" role="status"></p>
+
+  <section id="result" hidden>
+    <h2 id="verdict"></h2>
+    <p id="explain"></p>
+    <div id="scale" aria-hidden="true">
+      <div id="band"></div><div id="marker"></div>
+      <span>Real</span><span>Unsure</span><span>Fake</span>
+    </div>
+    <div id="views" role="group" aria-label="What to show on each face" hidden>
+      <button data-view="image" aria-pressed="true">Face</button>
+      <button data-view="heatmap" aria-pressed="false">What raised the score</button>
+      <button data-view="graph" aria-pressed="false">Patch graph</button>
+    </div>
+    <p id="view-note"></p>
+    <ul id="faces"></ul>
+  </section>
+</main>
+<footer>The score is an estimate from a small research model. It can be wrong, more often on kinds of fakes it was not trained on, and it is not evidence that a file is genuine or manipulated.</footer>
+<script src="script.js"></script>
+</body>
+</html>
